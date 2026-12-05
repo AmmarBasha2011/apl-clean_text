@@ -1,0 +1,20 @@
+{
+  "name": "clean_text",
+  "package": "clean-text",
+  "version": "1.0.0",
+  "title": "مكتبة clean_text — مكتبة cleantext للغة APL للغة APL",
+  "description": "مكتبة cleantext للغة APL. كلمات عربية للغة APL تلف حزمة cleantext.",
+  "entry": "clean_text_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "clean-text"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "clean_text"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-clean_text"
+}
