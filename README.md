@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة clean_text للغة APL
 
 مكتبة cleantext للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cleantext`.
